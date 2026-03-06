@@ -1,0 +1,117 @@
+# ─── Dependencies ────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Expo ────────────────────────────────────────────────────────────────────
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# ─── Native builds ───────────────────────────────────────────────────────────
+# iOS
+ios/
+*.ipa
+*.xcarchive
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+
+# Android
+android/
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+local.properties
+
+# ─── Build & compiler output ─────────────────────────────────────────────────
+build/
+out/
+*.js.map
+*.d.ts.map
+lib-esm/
+lib-cjs/
+
+# TypeScript incremental compilation
+*.tsbuildinfo
+
+# ─── Metro bundler ───────────────────────────────────────────────────────────
+.metro-health-check*
+metro-cache/
+.cache/
+
+# ─── Tests & coverage ────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+jest-results/
+test-results/
+
+# ─── Environment & secrets ───────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+logs/
+
+# ─── Package manager locks (keep only one) ───────────────────────────────────
+# Uncomment the one you are NOT using:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ─── Local SQLite databases ──────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# ─── macOS ───────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ─── JetBrains / WebStorm ────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ─── VS Code ─────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+# Keep: .vscode/tasks.json (shared build tasks)
+
+# ─── Miscellaneous ───────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.tgz
+tmp/
+temp/
+.tmp/
